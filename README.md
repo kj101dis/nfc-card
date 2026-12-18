@@ -16,3 +16,10 @@ because i am making this for advent a hackclub program i had to follow its guide
 
 
  it cost $48 to make this idk y its so expensive with pcba
+
+
+
+
+## pic
+
+<img width="496" height="338" alt="Screenshot 2026-12-17 at 8 57 53 PM" src="https://github.com/user-attachments/assets/8be817e9-8a71-48c1-b74b-2013c1af1894" />
